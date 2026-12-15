@@ -1,8 +1,8 @@
 <?php
 //hàm thuần
 $email=$_POST['email'];
-$psw=$_POST['password'];
-if($email=="admin@gmail.com" && $psw=="123") {
+$pwd=$_POST['password'];
+if($email=="admin@gmail.com" && $pwd=="123") {
     echo "Dang nhap thanh cong nha bro "."Xin chao: $email";
     // dấu chấm trong php là phép nối
   }
@@ -10,9 +10,9 @@ if($email=="admin@gmail.com" && $psw=="123") {
 
 //hàm có đầu vào
 $email=$_POST['email'];
-$psw=$_POST['password'];
+$pwd=$_POST['password'];
 function login($email, $password) {
-  if($email=="admin@gmail.com" && $psw=="123") {
+  if($email=="admin@gmail.com" && $pwd=="123") {
     echo "Dang nhap thanh cong nha bro "."Xin chao: $email";
     // dấu chấm trong php là phép nối
   }
@@ -21,9 +21,9 @@ login($email, $password); //gọi hàm
 
 // hàm có đầu ra
 $email=$_POST['email'];
-$psw=$_POST['password'];
+$pwd=$_POST['password'];
 function login($email, $password) {
-  if($email=="admin@gmail.com" && $psw=="123") {
+  if($email=="admin@gmail.com" && $pwd=="123") {
     return true;
   }
   else {
